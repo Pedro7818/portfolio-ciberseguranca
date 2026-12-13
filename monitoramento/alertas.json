@@ -1,0 +1,5 @@
+[
+ {"agent":{"name":"arquivos"},"rule":{"level":11,"description":"Alteração de configuração"}},
+ {"agent":{"name":"estacao"},"rule":{"level":4,"description":"Serviço reiniciado"}},
+ {"agent":{"name":"portal"},"rule":{"level":9,"description":"Falhas repetidas de acesso"}}
+]

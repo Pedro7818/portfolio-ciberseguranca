@@ -1,0 +1,4 @@
+risco,probabilidade,impacto,responsavel,controle,evidencia
+Falha na restauração,4,5,Infraestrutura,Testar recuperação,Relatório de restauração
+Acesso excessivo,3,4,Identidades,Revisar grupos,Aprovação do gestor
+Perda de registros,2,3,Operações,Conferir retenção,Amostra de logs
